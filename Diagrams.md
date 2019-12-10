@@ -10,3 +10,5 @@
 ![Backend Structure](https://i.imgur.com/euuROng.jpg)
 ## Frontend Structure
 ![Frontend Structure](https://i.imgur.com/6EADb7V.jpg)
+## Data management platform architecture
+![Data management platform architecture](https://i.imgur.com/MZbNz6z.jpg)
