@@ -1,36 +1,36 @@
-**Show User**
+**Login user**
 ----
-  Returns json data about a single user.
+  Returns json data about a single user and token.
 
 * **URL**
 
-  /users/:id
+  /api/autt/login
 
 * **Method:**
 
-  `GET`
+  `POST`
   
 *  **URL Params**
 
    **Required:**
  
-   `id=[integer]`
+   None
 
 * **Data Params**
 
-  None
+  { user }
 
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
+    **Content:** `{ user, token }`
  
 * **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "User doesn't exist" }`
+    **Content:** `{ error : "Not found" }`
 
   OR
 
   * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "You are unauthorized to make this request." }`
+    **Content:** `{ error : "Unauthorized." }`
